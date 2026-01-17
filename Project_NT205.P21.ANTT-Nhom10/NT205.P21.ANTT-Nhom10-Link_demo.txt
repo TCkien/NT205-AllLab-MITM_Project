@@ -1,0 +1,3 @@
+[NT205.P21.ANTT]_Nhom10_Initial Access: https://youtu.be/fiVra0X6K4Q
+[NT205.P21.ANTT]_Nhom10_Privilege Escalation + Persistence: https://youtu.be/MaXqjid0isQ
+[NT205.P21.ANTT]_Nhom10_Mitm: https://youtu.be/fXWCgJD5Rbk
